@@ -199,6 +199,69 @@ main {
   text-decoration: none;
 }
 
+.project-status {
+  display: inline-block;
+  margin: 0.65rem 0 0;
+  padding: 0.2rem 0.65rem;
+  border: 1px solid $primary-color;
+  border-radius: 999px;
+  color: $primary-color;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.project-figure {
+  margin: 2rem auto;
+  max-width: 860px;
+
+  img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 8px;
+  }
+
+  figcaption {
+    margin-top: 0.6rem;
+    color: #555;
+    font-size: 0.95rem;
+  }
+}
+
+.report-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 1.25rem 0;
+}
+
+.project-report {
+  width: 100%;
+  margin: 1.5rem 0;
+}
+
+.project-report iframe {
+  display: block;
+  width: 100%;
+  height: min(80vh, 900px);
+  min-height: 500px;
+  border: 1px solid #d5d7dc;
+  border-radius: 8px;
+}
+
+@media (max-width: 575.98px) {
+  .project-report iframe {
+    height: 70vh;
+    min-height: 450px;
+  }
+
+  .report-actions .btn {
+    width: 100%;
+    text-align: center;
+  }
+}
+
 .gallery-item:hover {
   transform: scale(1.05); 
 }
